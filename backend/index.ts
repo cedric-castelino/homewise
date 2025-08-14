@@ -56,7 +56,7 @@ app.listen(port, () => {
 
 mongoose
   .connect(
-    "mongodb+srv://homewiseh16a:T2_Software@cluster0.snpll2b.mongodb.net/homewiseData?retryWrites=true&w=majority&appName=Cluster0",
+    process.env.MONGODBKEY,
   )
   .then(() => {
     // PropertyData.createIndexes(); <- this will have to be uncommented in production build
